@@ -9,10 +9,10 @@ export const uses: KvSectionData[] = [
     id: "hardware",
     title: "Hardware",
     rows: [
-      { key: "Laptop", items: [{ name: "MacBook Pro 16″", href: "https://www.apple.com/macbook-pro/" }] },
+      { key: "Laptop", items: [{ name: "MacBook Pro M5 Pro", href: "https://www.apple.com/macbook-pro/" }] },
       { key: "Display", items: [{ name: "LG 27US500-W", href: "https://www.lg.com/us/monitors/lg-27us500-w-4k-uhd-monitor" }] },
       { key: "Keyboard", items: [{ name: "Logitech MX Mechanical Mini", href: "https://www.logitech.com/en-us/shop/p/mx-mechanical-mini" }], note: "Tactile" },
-      { key: "Mouse", items: [{ name: "Logitech MX Master 3S", href: "https://www.logitech.com/en-us/shop/p/mx-master-3s" }] },
+      { key: "Mouse", items: [{ name: "Logitech MX Master 4", href: "https://www.logitech.com/en-us/shop/p/mx-master-4" }] },
     ],
   },
   {
@@ -22,7 +22,6 @@ export const uses: KvSectionData[] = [
       { key: "Primary editor", items: [{ name: "PhpStorm", href: "https://www.jetbrains.com/phpstorm/" }] },
       { key: "Secondary editor", items: [{ name: "VS Code", href: "https://code.visualstudio.com/" }] },
       { key: "Terminal", items: [{ name: "Warp", href: "https://www.warp.dev/" }] },
-      { key: "Prompt", items: [{ name: "Starship", href: "https://starship.rs/" }] },
       { key: "Containers", items: [{ name: "Docker Desktop", href: "https://www.docker.com/products/docker-desktop/" }] },
     ],
   },
@@ -39,7 +38,6 @@ export const uses: KvSectionData[] = [
       },
       { key: "Notes", items: [{ name: "Notion", href: "https://www.notion.com/" }] },
       { key: "Tasks", items: [{ name: "Todoist", href: "https://www.todoist.com/" }] },
-      { key: "Launcher", items: [{ name: "Raycast", href: "https://www.raycast.com/" }] },
       { key: "Passwords", items: [{ name: "1Password", href: "https://1password.com/" }] },
     ],
   },
