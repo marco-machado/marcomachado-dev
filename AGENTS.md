@@ -23,7 +23,7 @@ Run `npm run lint && npm run typecheck && npm run build` before finishing code c
 
 ## Architecture
 
-- **Static export** — `next.config.ts` sets `output: "export"`, `trailingSlash: true`, `images.unoptimized: true`, and `experimental: { viewTransition: true }`. No runtime server, server actions, or request-time rendering
+- **Static export** — `next.config.ts` sets `output: "export"`, `trailingSlash: true`, and `images.unoptimized: true`. No runtime server, server actions, or request-time rendering
 - **Routes** — `/`, `/about`, `/uses`, `/ai-tools`, `/blog`, `/blog/[slug]`, plus generated `/rss.xml`, `/sitemap.xml`, `/robots.txt` in `src/app/`
 - **Site data** — `src/lib/site.ts` (metadata, nav, contact links), `src/lib/data.ts` (Uses and AI Tools entries), `src/lib/showcase.ts` (home hero, tool picks, projects)
 - **Articles** — Markdown in `content/blog/`, validated at build time by `src/lib/posts.ts` (strict Zod schema). Slug = filename minus `.md`. Drafts are excluded from pages, lists, RSS, and sitemap

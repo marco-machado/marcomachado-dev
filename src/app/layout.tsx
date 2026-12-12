@@ -1,4 +1,3 @@
-/// <reference types="react/canary" />
 import { ViewTransition } from "react";
 import type { Metadata, Viewport } from "next";
 import { mono } from "@/lib/fonts";
