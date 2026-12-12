@@ -40,16 +40,24 @@
       animation: motion-rise 0.5s var(--motion-ease) both;
     }
 
-    .hero__prompts li:nth-child(1) {
-      animation-delay: 1.3s;
+    @supports (animation-delay: calc(sibling-index() * 0.1s)) {
+      .hero__prompts li {
+        animation-delay: calc(1.2s + sibling-index() * 0.1s);
+      }
     }
 
-    .hero__prompts li:nth-child(2) {
-      animation-delay: 1.4s;
-    }
+    @supports not (animation-delay: calc(sibling-index() * 0.1s)) {
+      .hero__prompts li:nth-child(1) {
+        animation-delay: 1.3s;
+      }
 
-    .hero__prompts li:nth-child(3) {
-      animation-delay: 1.5s;
+      .hero__prompts li:nth-child(2) {
+        animation-delay: 1.4s;
+      }
+
+      .hero__prompts li:nth-child(3) {
+        animation-delay: 1.5s;
+      }
     }
 
     /* Where the headline wraps, typing would reveal both lines at once: rise in instead */
