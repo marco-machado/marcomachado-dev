@@ -29,5 +29,4 @@ export const toolPicks = [
   { name: "PhpStorm", page: "/uses/" },
   { name: "Warp", page: "/uses/" },
   { name: "Notion", page: "/uses/" },
-  { name: "Raycast", page: "/uses/" },
 ];
